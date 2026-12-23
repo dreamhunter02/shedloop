@@ -1,0 +1,126 @@
+=== START STAGE A: Ouro-1.4B t0 sweep ===
+Loading ByteDance/Ouro-1.4B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:   0%|          | 1/269 [00:00<03:53,  1.15it/s]Loading weights:   1%|▏         | 4/269 [00:01<01:44,  2.53it/s]Loading weights:   5%|▍         | 13/269 [00:01<00:24, 10.29it/s]Loading weights:   7%|▋         | 19/269 [00:02<00:17, 14.63it/s]Loading weights:  11%|█         | 29/269 [00:02<00:09, 24.90it/s]Loading weights:  13%|█▎        | 35/269 [00:02<00:07, 30.01it/s]Loading weights:  15%|█▌        | 41/269 [00:02<00:07, 28.80it/s]Loading weights:  19%|█▉        | 51/269 [00:02<00:05, 38.01it/s]Loading weights:  21%|██        | 57/269 [00:02<00:05, 36.17it/s]Loading weights:  24%|██▍       | 64/269 [00:02<00:05, 37.69it/s]Loading weights:  28%|██▊       | 74/269 [00:03<00:04, 44.98it/s]Loading weights:  32%|███▏      | 85/269 [00:03<00:03, 52.41it/s]Loading weights:  36%|███▌      | 96/269 [00:03<00:02, 59.04it/s]Loading weights:  38%|███▊      | 103/269 [00:03<00:02, 59.63it/s]Loading weights:  41%|████      | 110/269 [00:03<00:02, 53.57it/s]Loading weights:  44%|████▍     | 119/269 [00:03<00:02, 51.64it/s]Loading weights:  47%|████▋     | 127/269 [00:04<00:02, 50.32it/s]Loading weights:  49%|████▉     | 133/269 [00:04<00:03, 44.27it/s]Loading weights:  52%|█████▏    | 140/269 [00:04<00:02, 47.29it/s]Loading weights:  56%|█████▌    | 151/269 [00:04<00:01, 59.54it/s]Loading weights:  61%|██████    | 163/269 [00:04<00:01, 64.50it/s]Loading weights:  64%|██████▍   | 172/269 [00:04<00:01, 65.31it/s]Loading weights:  67%|██████▋   | 180/269 [00:04<00:01, 67.51it/s]Loading weights:  70%|██████▉   | 187/269 [00:05<00:01, 51.73it/s]Loading weights:  72%|███████▏  | 194/269 [00:05<00:01, 52.48it/s]Loading weights:  74%|███████▍  | 200/269 [00:05<00:01, 42.14it/s]Loading weights:  77%|███████▋  | 206/269 [00:05<00:01, 42.95it/s]Loading weights:  80%|████████  | 216/269 [00:05<00:01, 47.50it/s]Loading weights:  83%|████████▎ | 222/269 [00:05<00:00, 48.90it/s]Loading weights:  88%|████████▊ | 236/269 [00:06<00:00, 63.04it/s]Loading weights:  90%|█████████ | 243/269 [00:06<00:00, 58.82it/s]Loading weights:  93%|█████████▎| 250/269 [00:06<00:00, 49.05it/s]Loading weights:  97%|█████████▋| 260/269 [00:06<00:00, 54.07it/s]Loading weights:  99%|█████████▉| 266/269 [00:06<00:00, 44.14it/s]Loading weights: 100%|██████████| 269/269 [00:06<00:00, 39.54it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2137.63it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1941.42it/s]
+Model=ByteDance/Ouro-1.4B-Thinking | n=500 | B=32 | cap=4096 | pages=25500 (74.7 GiB)
+  [adm_d3        ] 100/500 | running acc=77.00% | run=32 free=17096 |  128.2s
+  [adm_d3        ] 200/500 | running acc=70.50% | run=32 free=16721 |  277.8s
+  [adm_d3        ] 300/500 | running acc=69.00% | run=32 free=13241 |  427.1s
+  [adm_d3        ] 400/500 | running acc=67.75% | run=32 free=16247 |  558.1s
+  [adm_d3        ] 500/500 | running acc=66.40% | run=1 free=25499 |  710.6s
+  [adm_d3        ] DONE acc=66.40% (332/500) | nc=88.06% | cap=28.0% | rep=0.2% | med_tot=1949 | tok_d=3.000 step_d=3.000 | work=3.575M w/ok=10,768 | 710.6s
+  [adm_d2        ] 100/500 | running acc=70.00% | run=32 free=18267 |  100.8s
+  [adm_d2        ] 200/500 | running acc=63.00% | run=32 free=18759 |  205.8s
+  [adm_d2        ] 300/500 | running acc=61.00% | run=32 free=18047 |  313.8s
+  [adm_d2        ] 400/500 | running acc=60.25% | run=32 free=18625 |  417.7s
+  [adm_d2        ] 500/500 | running acc=58.60% | run=1 free=25499 |  527.6s
+  [adm_d2        ] DONE acc=58.60% (293/500) | nc=90.13% | cap=37.2% | rep=0.6% | med_tot=2231 | tok_d=2.000 step_d=2.000 | work=2.557M w/ok=8,726 | 527.6s
+  [dem_3to2_128  ] 100/500 | running acc=67.00% | run=32 free=18804 |  118.6s
+  [dem_3to2_128  ] 200/500 | running acc=63.50% | run=32 free=19505 |  242.4s
+  [dem_3to2_128  ] 300/500 | running acc=61.67% | run=32 free=17991 |  369.3s
+  [dem_3to2_128  ] 400/500 | running acc=61.25% | run=32 free=18356 |  485.3s
+  [dem_3to2_128  ] 500/500 | running acc=59.80% | run=1 free=25499 |  606.6s
+  [dem_3to2_128  ] DONE acc=59.80% (299/500) | nc=87.35% | cap=33.6% | rep=0.2% | med_tot=2110 | tok_d=2.053 step_d=2.730 | work=2.623M w/ok=8,774 | 606.6s
+  [dem_3to2_256  ] 100/500 | running acc=76.00% | run=32 free=18118 |  119.6s
+  [dem_3to2_256  ] 200/500 | running acc=66.50% | run=32 free=19491 |  246.1s
+  [dem_3to2_256  ] 300/500 | running acc=65.00% | run=32 free=17181 |  379.6s
+  [dem_3to2_256  ] 400/500 | running acc=63.50% | run=32 free=18787 |  496.8s
+  [dem_3to2_256  ] 500/500 | running acc=61.20% | run=1 free=25499 |  624.4s
+  [dem_3to2_256  ] DONE acc=61.20% (306/500) | nc=89.46% | cap=33.6% | rep=0.8% | med_tot=2206 | tok_d=2.108 step_d=2.868 | work=2.666M w/ok=8,711 | 624.4s
+  [dem_3to2_512  ] 100/500 | running acc=73.00% | run=32 free=19365 |  116.7s
+  [dem_3to2_512  ] 200/500 | running acc=66.50% | run=32 free=19014 |  248.7s
+  [dem_3to2_512  ] 300/500 | running acc=64.33% | run=32 free=18242 |  381.0s
+  [dem_3to2_512  ] 400/500 | running acc=63.00% | run=32 free=19246 |  498.8s
+  [dem_3to2_512  ] 500/500 | running acc=61.80% | run=1 free=25499 |  622.9s
+  [dem_3to2_512  ] DONE acc=61.80% (309/500) | nc=89.44% | cap=31.8% | rep=0.6% | med_tot=1991 | tok_d=2.220 step_d=2.908 | work=2.735M w/ok=8,851 | 622.9s
+  [dem_3to2_1024 ] 100/500 | running acc=74.00% | run=32 free=18511 |  116.0s
+  [dem_3to2_1024 ] 200/500 | running acc=66.50% | run=32 free=18937 |  243.4s
+  [dem_3to2_1024 ] 300/500 | running acc=65.33% | run=32 free=16356 |  376.6s
+  [dem_3to2_1024 ] 400/500 | running acc=63.50% | run=32 free=19119 |  492.9s
+  [dem_3to2_1024 ] 500/500 | running acc=62.20% | run=1 free=25499 |  630.6s
+  [dem_3to2_1024 ] DONE acc=62.20% (311/500) | nc=88.66% | cap=31.2% | rep=0.6% | med_tot=1981 | tok_d=2.413 step_d=2.922 | work=2.931M w/ok=9,425 | 630.6s
+
+=== SUMMARY (ByteDance/Ouro-1.4B-Thinking, n=500, cap=4096) ===
+  d3 vs d2: 66.40% vs 58.60% | work 3.575M vs 2.557M
+  dem_3to2_128  : acc=59.80% (299/500) | work=2.623M | eq-comp mix(6.5% d3)=59.11% | GAIN=+0.69 pts | vs d3 +21/-54(p=0.00018) | vs d2 +42/-36(p=0.57159) | pre128=339/500
+  dem_3to2_256  : acc=61.20% (306/500) | work=2.666M | eq-comp mix(10.7% d3)=59.44% | GAIN=+1.76 pts | vs d3 +13/-39(p=0.00041) | vs d2 +45/-32(p=0.17106) | pre256=229/500
+  dem_3to2_512  : acc=61.80% (309/500) | work=2.735M | eq-comp mix(17.5% d3)=59.96% | GAIN=+1.84 pts | vs d3 +17/-40(p=0.0032) | vs d2 +43/-27(p=0.07224) | pre512=121/500
+  dem_3to2_1024 : acc=62.20% (311/500) | work=2.931M | eq-comp mix(36.7% d3)=61.47% | GAIN=+0.73 pts | vs d3 +16/-37(p=0.00549) | vs d2 +52/-34(p=0.06615) | pre1024=90/500
+Saved /work/results_gh200/t0_sweep_ouro14b_n500.json
+=== START STAGE B: Ouro-1.4B cap=8192 (n=100) ===
+Loading ByteDance/Ouro-1.4B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:   0%|          | 1/269 [00:01<07:53,  1.77s/it]Loading weights:   6%|▋         | 17/269 [00:01<00:21, 11.85it/s]Loading weights:   9%|▊         | 23/269 [00:02<00:15, 15.96it/s]Loading weights:  11%|█         | 29/269 [00:02<00:11, 20.94it/s]Loading weights:  13%|█▎        | 35/269 [00:02<00:08, 26.23it/s]Loading weights:  15%|█▌        | 41/269 [00:02<00:07, 30.28it/s]Loading weights:  17%|█▋        | 47/269 [00:02<00:06, 32.81it/s]Loading weights:  19%|█▉        | 52/269 [00:02<00:07, 30.82it/s]Loading weights:  21%|██        | 57/269 [00:02<00:06, 33.22it/s]Loading weights:  23%|██▎       | 63/269 [00:03<00:06, 33.75it/s]Loading weights:  28%|██▊       | 74/269 [00:03<00:04, 44.66it/s]Loading weights:  32%|███▏      | 86/269 [00:03<00:03, 54.36it/s]Loading weights:  36%|███▌      | 96/269 [00:03<00:03, 52.17it/s]Loading weights:  40%|███▉      | 107/269 [00:03<00:02, 60.39it/s]Loading weights:  44%|████▍     | 118/269 [00:03<00:02, 59.82it/s]Loading weights:  46%|████▋     | 125/269 [00:04<00:02, 54.35it/s]Loading weights:  49%|████▊     | 131/269 [00:04<00:03, 41.11it/s]Loading weights:  51%|█████▏    | 138/269 [00:04<00:02, 44.65it/s]Loading weights:  56%|█████▌    | 151/269 [00:04<00:01, 60.34it/s]Loading weights:  61%|██████    | 163/269 [00:04<00:01, 64.28it/s]Loading weights:  64%|██████▍   | 172/269 [00:04<00:01, 65.24it/s]Loading weights:  67%|██████▋   | 180/269 [00:04<00:01, 67.69it/s]Loading weights:  70%|██████▉   | 188/269 [00:05<00:01, 53.96it/s]Loading weights:  72%|███████▏  | 195/269 [00:05<00:01, 45.94it/s]Loading weights:  75%|███████▍  | 201/269 [00:05<00:01, 45.35it/s]Loading weights:  77%|███████▋  | 206/269 [00:05<00:01, 43.90it/s]Loading weights:  81%|████████  | 217/269 [00:05<00:01, 49.76it/s]Loading weights:  83%|████████▎ | 223/269 [00:05<00:00, 50.99it/s]Loading weights:  88%|████████▊ | 238/269 [00:06<00:00, 64.28it/s]Loading weights:  91%|█████████ | 245/269 [00:06<00:00, 56.47it/s]Loading weights:  93%|█████████▎| 251/269 [00:06<00:00, 48.99it/s]Loading weights:  97%|█████████▋| 260/269 [00:06<00:00, 52.02it/s]Loading weights:  99%|█████████▉| 266/269 [00:06<00:00, 42.79it/s]Loading weights: 100%|██████████| 269/269 [00:06<00:00, 39.12it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2212.04it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2996.64it/s]
+Model=ByteDance/Ouro-1.4B-Thinking | n=100 | B=16 | cap=8192 | pages=25500 (74.7 GiB)
+  [adm_d3        ] 100/100 | running acc=75.00% | run=1 free=25499 |  412.3s
+  [adm_d3        ] DONE acc=75.00% (75/100) | nc=90.24% | cap=18.0% | rep=1.0% | med_tot=2639 | tok_d=3.000 step_d=3.000 | work=1.053M w/ok=14,045 | 412.3s
+  [adm_d2        ] 100/100 | running acc=59.00% | run=1 free=25499 |  368.5s
+  [adm_d2        ] DONE acc=59.00% (59/100) | nc=86.76% | cap=32.0% | rep=2.0% | med_tot=4037 | tok_d=2.000 step_d=2.000 | work=0.891M w/ok=15,093 | 368.5s
+  [dem_3to2_512  ] 100/100 | running acc=60.00% | run=1 free=25499 |  389.1s
+  [dem_3to2_512  ] DONE acc=60.00% (60/100) | nc=88.24% | cap=32.0% | rep=4.0% | med_tot=2475 | tok_d=2.130 step_d=2.631 | work=0.870M w/ok=14,495 | 389.1s
+
+=== SUMMARY (ByteDance/Ouro-1.4B-Thinking, n=100, cap=8192) ===
+  d3 vs d2: 75.00% vs 59.00% | work 1.053M vs 0.891M
+  dem_3to2_512  : acc=60.00% (60/100) | work=0.870M | eq-comp mix(-13.0% d3)=56.93% | GAIN=+3.07 pts | vs d3 +2/-17(p=0.00073) | vs d2 +8/-7(p=1.0) | pre512=37/100
+Saved /work/results_gh200/cap8192_ouro14b_n100.json
+=== START STAGE C: Ouro-2.6B MATH-500 gate (n=500) ===
+Loading ByteDance/Ouro-2.6B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_2_dot_6B_hyphen_Thinking/f1edd81e7ac41355db670500ceaf204e0f73af68/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_2_dot_6B_hyphen_Thinking/f1edd81e7ac41355db670500ceaf204e0f73af68/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_2_dot_6B_hyphen_Thinking/f1edd81e7ac41355db670500ceaf204e0f73af68/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_2_dot_6B_hyphen_Thinking/f1edd81e7ac41355db670500ceaf204e0f73af68/modeling_ouro.py.
+Loading weights:   0%|          | 0/533 [00:00<?, ?it/s]Loading weights:   0%|          | 1/533 [00:00<07:17,  1.22it/s]Loading weights:   1%|          | 4/533 [00:01<03:28,  2.54it/s]Loading weights:   2%|▏         | 8/533 [00:01<01:29,  5.84it/s]Loading weights:   3%|▎         | 18/533 [00:01<00:34, 14.98it/s]Loading weights:   5%|▌         | 29/533 [00:02<00:19, 26.15it/s]Loading weights:   7%|▋         | 35/533 [00:02<00:17, 29.11it/s]Loading weights:   8%|▊         | 40/533 [00:02<00:18, 26.75it/s]Loading weights:  10%|▉         | 52/533 [00:02<00:12, 38.76it/s]Loading weights:  12%|█▏        | 62/533 [00:02<00:12, 37.24it/s]Loading weights:  14%|█▎        | 73/533 [00:03<00:09, 47.87it/s]Loading weights:  16%|█▌        | 84/533 [00:03<00:08, 51.32it/s]Loading weights:  18%|█▊        | 95/533 [00:03<00:08, 53.70it/s]Loading weights:  20%|█▉        | 104/533 [00:03<00:08, 49.32it/s]Loading weights:  22%|██▏       | 118/533 [00:03<00:07, 58.73it/s]Loading weights:  24%|██▍       | 128/533 [00:03<00:06, 65.07it/s]Loading weights:  26%|██▌       | 136/533 [00:04<00:06, 61.89it/s]Loading weights:  27%|██▋       | 143/533 [00:04<00:07, 53.95it/s]Loading weights:  28%|██▊       | 151/533 [00:04<00:06, 57.96it/s]Loading weights:  30%|██▉       | 158/533 [00:04<00:07, 47.76it/s]Loading weights:  32%|███▏      | 172/533 [00:04<00:06, 54.84it/s]Loading weights:  34%|███▍      | 183/533 [00:04<00:05, 64.03it/s]Loading weights:  36%|███▌      | 191/533 [00:05<00:05, 61.32it/s]Loading weights:  37%|███▋      | 198/533 [00:05<00:06, 53.48it/s]Loading weights:  38%|███▊      | 205/533 [00:05<00:06, 48.40it/s]Loading weights:  41%|████      | 216/533 [00:05<00:05, 55.14it/s]Loading weights:  43%|████▎     | 228/533 [00:05<00:04, 66.71it/s]Loading weights:  44%|████▍     | 237/533 [00:05<00:04, 65.15it/s]Loading weights:  46%|████▌     | 244/533 [00:05<00:04, 64.71it/s]Loading weights:  47%|████▋     | 251/533 [00:06<00:05, 51.11it/s]Loading weights:  49%|████▉     | 261/533 [00:06<00:04, 59.92it/s]Loading weights:  50%|█████     | 268/533 [00:06<00:04, 56.23it/s]Loading weights:  52%|█████▏    | 275/533 [00:06<00:04, 57.86it/s]Loading weights:  53%|█████▎    | 282/533 [00:06<00:04, 54.39it/s]Loading weights:  55%|█████▍    | 293/533 [00:06<00:04, 56.21it/s]Loading weights:  57%|█████▋    | 304/533 [00:07<00:04, 50.55it/s]Loading weights:  59%|█████▉    | 316/533 [00:07<00:03, 60.31it/s]Loading weights:  61%|██████    | 323/533 [00:07<00:03, 56.69it/s]Loading weights:  62%|██████▏   | 329/533 [00:07<00:03, 56.10it/s]Loading weights:  64%|██████▎   | 339/533 [00:07<00:03, 59.15it/s]Loading weights:  65%|██████▌   | 349/533 [00:07<00:02, 66.69it/s]Loading weights:  67%|██████▋   | 358/533 [00:07<00:02, 64.95it/s]Loading weights:  68%|██████▊   | 365/533 [00:08<00:02, 64.52it/s]Loading weights:  70%|██████▉   | 372/533 [00:08<00:03, 50.76it/s]Loading weights:  72%|███████▏  | 382/533 [00:08<00:02, 51.81it/s]Loading weights:  74%|███████▎  | 393/533 [00:08<00:02, 62.31it/s]Loading weights:  76%|███████▌  | 403/533 [00:08<00:02, 52.20it/s]Loading weights:  77%|███████▋  | 411/533 [00:08<00:02, 52.74it/s]Loading weights:  80%|███████▉  | 425/533 [00:09<00:01, 59.94it/s]Loading weights:  82%|████████▏ | 436/533 [00:09<00:01, 56.22it/s]Loading weights:  84%|████████▎ | 446/533 [00:09<00:01, 53.92it/s]Loading weights:  86%|████████▌ | 458/533 [00:09<00:01, 64.32it/s]Loading weights:  88%|████████▊ | 469/533 [00:09<00:00, 67.10it/s]Loading weights:  89%|████████▉ | 477/533 [00:09<00:00, 68.19it/s]Loading weights:  91%|█████████ | 485/533 [00:10<00:00, 57.48it/s]Loading weights:  92%|█████████▏| 492/533 [00:10<00:00, 47.60it/s]Loading weights:  94%|█████████▍| 503/533 [00:10<00:00, 51.23it/s]Loading weights:  96%|█████████▌| 512/533 [00:10<00:00, 50.39it/s]Loading weights:  98%|█████████▊| 525/533 [00:10<00:00, 59.91it/s]Loading weights: 100%|██████████| 533/533 [00:10<00:00, 48.77it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1960.64it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2891.58it/s]
+Model=ByteDance/Ouro-2.6B-Thinking | n=500 | B=16 | cap=4096 | pages=12600 (73.8 GiB)
+  [adm_d3        ] 100/500 | running acc=73.00% | run=16 free=7850 |  380.9s
+  [adm_d3        ] 200/500 | running acc=69.50% | run=16 free=7739 |  791.5s
+  [adm_d3        ] 300/500 | running acc=68.67% | run=16 free=7241 | 1181.7s
+  [adm_d3        ] 400/500 | running acc=68.50% | run=16 free=7964 | 1572.7s
+  [adm_d3        ] 500/500 | running acc=68.00% | run=1 free=12599 | 1997.3s
+  [adm_d3        ] DONE acc=68.00% (340/500) | nc=90.00% | cap=28.0% | rep=0.0% | med_tot=2014 | tok_d=3.000 step_d=3.000 | work=3.595M w/ok=10,574 | 1997.3s
+  [adm_d2        ] 100/500 | running acc=67.00% | run=16 free=9703 |  280.4s
+  [adm_d2        ] 200/500 | running acc=65.50% | run=16 free=9931 |  553.7s
+  [adm_d2        ] 300/500 | running acc=65.00% | run=16 free=9547 |  834.1s
+  [adm_d2        ] 400/500 | running acc=65.50% | run=16 free=9173 | 1100.5s
+  [adm_d2        ] 500/500 | running acc=64.20% | run=1 free=12599 | 1409.1s
+  [adm_d2        ] DONE acc=64.20% (321/500) | nc=89.50% | cap=31.4% | rep=0.2% | med_tot=2152 | tok_d=2.000 step_d=2.000 | work=2.498M w/ok=7,782 | 1409.1s
+  [dem_3to2_512  ] 100/500 | running acc=72.00% | run=16 free=9319 |  338.5s
+  [dem_3to2_512  ] 200/500 | running acc=67.00% | run=16 free=9038 |  724.5s
+  [dem_3to2_512  ] 300/500 | running acc=67.33% | run=16 free=8085 | 1092.0s
+  [dem_3to2_512  ] 400/500 | running acc=65.25% | run=16 free=8957 | 1453.0s
+  [dem_3to2_512  ] 500/500 | running acc=64.00% | run=1 free=12599 | 1837.6s
+  [dem_3to2_512  ] DONE acc=64.00% (320/500) | nc=90.67% | cap=31.4% | rep=0.2% | med_tot=2166 | tok_d=2.214 step_d=2.926 | work=2.810M w/ok=8,781 | 1837.6s
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-oo8l7kl2'}
+  warnings.warn(

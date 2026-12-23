@@ -1,0 +1,40 @@
+{
+  "source": "cap8192_ouro14b_n300.json",
+  "n": 300,
+  "cap": 8192,
+  "adm_d3": {
+    "acc": 75.67,
+    "correct": 227,
+    "nc_acc": 89.37,
+    "cap_pct": 15.33,
+    "median_total_len": 1846,
+    "mean_gen_len": 3036.48,
+    "non_cap_mean_gen_len": 2102.8,
+    "total_work_M": 2.833,
+    "work_per_correct": 12480.7,
+    "kv_slot_steps_B": 7.8354
+  },
+  "adm_d2": {
+    "acc": 64.0,
+    "correct": 192,
+    "nc_acc": 86.04,
+    "cap_pct": 26.0,
+    "median_total_len": 2076,
+    "mean_gen_len": 3644.72,
+    "non_cap_mean_gen_len": 2047.02,
+    "total_work_M": 2.254,
+    "work_per_correct": 11737.9,
+    "kv_slot_steps_B": 7.1774
+  },
+  "mcnemar_d3_vs_d2": {
+    "only_d3": 41,
+    "only_d2": 6,
+    "exact_p": 1.7716986633331544e-07
+  },
+  "len_ratio_mean_d2_over_d3": 1.2003,
+  "naive_per_token_saving_pct": 33.33,
+  "actual_work_saving_pct": 20.44,
+  "actual_kv_slot_step_saving_pct": 8.4,
+  "work_saving_evaporated_pct": 38.7,
+  "kv_saving_evaporated_pct": 74.8
+}

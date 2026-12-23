@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+traces/
+figures_out/
+*.tar.gz

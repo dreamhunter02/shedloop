@@ -1,0 +1,115 @@
+=== START FINAL PIPELINE: V2 FAIR 8-ARM (r=2.0, s=0) ===
+Loading ByteDance/Ouro-1.4B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:   0%|          | 1/269 [00:00<03:53,  1.15it/s]Loading weights:   1%|▏         | 4/269 [00:01<01:44,  2.53it/s]Loading weights:   7%|▋         | 18/269 [00:01<00:18, 13.86it/s]Loading weights:   8%|▊         | 22/269 [00:02<00:14, 16.58it/s]Loading weights:  11%|█         | 29/269 [00:02<00:10, 22.99it/s]Loading weights:  13%|█▎        | 34/269 [00:02<00:08, 27.00it/s]Loading weights:  14%|█▍        | 39/269 [00:02<00:07, 29.56it/s]Loading weights:  16%|█▋        | 44/269 [00:02<00:07, 31.50it/s]Loading weights:  19%|█▉        | 51/269 [00:02<00:05, 38.63it/s]Loading weights:  21%|██        | 56/269 [00:02<00:06, 34.26it/s]Loading weights:  24%|██▍       | 64/269 [00:02<00:05, 38.15it/s]Loading weights:  28%|██▊       | 74/269 [00:03<00:04, 45.85it/s]Loading weights:  32%|███▏      | 85/269 [00:03<00:03, 53.43it/s]Loading weights:  36%|███▌      | 96/269 [00:03<00:03, 53.35it/s]Loading weights:  40%|███▉      | 107/269 [00:03<00:03, 52.33it/s]Loading weights:  44%|████▍     | 119/269 [00:03<00:02, 55.87it/s]Loading weights:  48%|████▊     | 128/269 [00:04<00:02, 55.16it/s]Loading weights:  50%|████▉     | 134/269 [00:04<00:02, 48.54it/s]Loading weights:  52%|█████▏    | 140/269 [00:04<00:02, 48.71it/s]Loading weights:  56%|█████▌    | 151/269 [00:04<00:01, 60.48it/s]Loading weights:  60%|██████    | 162/269 [00:04<00:01, 71.65it/s]Loading weights:  63%|██████▎   | 170/269 [00:04<00:01, 69.30it/s]Loading weights:  66%|██████▌   | 178/269 [00:04<00:01, 62.05it/s]Loading weights:  69%|██████▉   | 185/269 [00:05<00:01, 47.27it/s]Loading weights:  72%|███████▏  | 194/269 [00:05<00:01, 52.73it/s]Loading weights:  74%|███████▍  | 200/269 [00:05<00:01, 42.81it/s]Loading weights:  77%|███████▋  | 206/269 [00:05<00:01, 43.62it/s]Loading weights:  81%|████████  | 217/269 [00:05<00:01, 49.48it/s]Loading weights:  83%|████████▎ | 223/269 [00:05<00:00, 50.52it/s]Loading weights:  88%|████████▊ | 238/269 [00:06<00:00, 63.78it/s]Loading weights:  91%|█████████ | 245/269 [00:06<00:00, 55.91it/s]Loading weights:  93%|█████████▎| 251/269 [00:06<00:00, 48.53it/s]Loading weights:  97%|█████████▋| 260/269 [00:06<00:00, 51.80it/s]Loading weights:  99%|█████████▉| 266/269 [00:06<00:00, 40.68it/s]Loading weights: 100%|██████████| 269/269 [00:06<00:00, 39.41it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2272.41it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1347.68it/s]
+  Allocated Grace pinned swap pool: 16000 pages (46.9 GiB) in 2.2s
+Loaded 160 MATH-500 items | pages=24000 | uniform min_free=96
+
+=== V2 FAIR | RATE=2.0 rps | SEED=0 | CV=2.0 ===
+    [queue_d3_r2.0_s0] step=1000 t=12.5s done=2/160 run=28 wait=0 swap=0 util=14.8% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=2000 t=29.2s done=8/160 run=48 wait=0 swap=0 util=37.7% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=3000 t=59.8s done=28/160 run=109 wait=0 swap=0 util=94.0% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=4000 t=108.3s done=59/160 run=56 wait=45 swap=0 util=99.9% prem=249 dem=0
+    [queue_d3_r2.0_s0] step=5000 t=154.0s done=81/160 run=63 wait=16 swap=0 util=99.7% prem=424 dem=0
+    [queue_d3_r2.0_s0] step=6000 t=195.7s done=101/160 run=59 wait=0 swap=0 util=88.2% prem=574 dem=0
+    [queue_d3_r2.0_s0] step=7000 t=214.7s done=138/160 run=22 wait=0 swap=0 util=33.6% prem=574 dem=0
+    [queue_d3_r2.0_s0] step=8000 t=232.0s done=141/160 run=19 wait=0 swap=0 util=45.0% prem=574 dem=0
+    [queue_d3_r2.0_s0] step=9000 t=247.4s done=150/160 run=10 wait=0 swap=0 util=27.7% prem=574 dem=0
+  DONE [queue_d3_r2.0_s0            ] mk=259.1s | acc=63.75% (102/160) | ok_rps=0.394 | TTFT99=48.24s | TPOT99=202.4ms | GAP99= 47.96s | TBT99=334.9ms | SLO(2,35,g2)= 34.4% okGP=0.170 | prem=574 dem= 0 swp=  0.0GB rec=122222
+    [recompute_d3_r2.0_s0] step=1000 t=12.3s done=3/160 run=27 wait=0 swap=0 util=13.7% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=2000 t=28.5s done=10/160 run=46 wait=0 swap=0 util=33.7% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=3000 t=57.1s done=28/160 run=107 wait=0 swap=0 util=85.9% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=4000 t=110.8s done=61/160 run=75 wait=24 swap=0 util=99.9% prem=293 dem=0
+    [recompute_d3_r2.0_s0] step=5000 t=160.8s done=74/160 run=49 wait=37 swap=0 util=99.9% prem=565 dem=0
+    [recompute_d3_r2.0_s0] step=6000 t=207.4s done=95/160 run=65 wait=0 swap=0 util=84.1% prem=753 dem=0
+    [recompute_d3_r2.0_s0] step=7000 t=227.3s done=135/160 run=25 wait=0 swap=0 util=30.2% prem=753 dem=0
+    [recompute_d3_r2.0_s0] step=8000 t=242.8s done=142/160 run=18 wait=0 swap=0 util=36.8% prem=753 dem=0
+    [recompute_d3_r2.0_s0] step=9000 t=261.0s done=143/160 run=17 wait=0 swap=0 util=48.2% prem=753 dem=0
+  DONE [recompute_d3_r2.0_s0        ] mk=275.2s | acc=61.88% (99/160) | ok_rps=0.360 | TTFT99= 9.98s | TPOT99=287.4ms | GAP99= 38.35s | TBT99=336.7ms | SLO(2,35,g2)= 28.8% okGP=0.138 | prem=753 dem= 0 swp=  0.0GB rec=148572
+    [recompute_d3_trig_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.6% prem=0 dem=0
+    [recompute_d3_trig_r2.0_s0] step=2000 t=28.8s done=9/160 run=47 wait=0 swap=0 util=35.8% prem=0 dem=0
+    [recompute_d3_trig_r2.0_s0] step=3000 t=61.5s done=26/160 run=79 wait=35 swap=0 util=78.0% prem=74 dem=0
+    [recompute_d3_trig_r2.0_s0] step=4000 t=266.1s done=42/160 run=84 wait=34 swap=0 util=82.3% prem=2370 dem=0
+    [recompute_d3_trig_r2.0_s0] step=5000 t=346.0s done=65/160 run=95 wait=0 swap=0 util=82.2% prem=3021 dem=0
+    [recompute_d3_trig_r2.0_s0] step=6000 t=383.8s done=91/160 run=69 wait=0 swap=0 util=73.6% prem=3172 dem=0
+    [recompute_d3_trig_r2.0_s0] step=7000 t=406.7s done=121/160 run=39 wait=0 swap=0 util=70.6% prem=3172 dem=0
+    [recompute_d3_trig_r2.0_s0] step=8000 t=430.6s done=131/160 run=29 wait=0 swap=0 util=75.5% prem=3172 dem=0
+    [recompute_d3_trig_r2.0_s0] step=9000 t=448.3s done=147/160 run=13 wait=0 swap=0 util=37.1% prem=3172 dem=0
+  DONE [recompute_d3_trig_r2.0_s0   ] mk=458.7s | acc=64.38% (103/160) | ok_rps=0.225 | TTFT99=21.16s | TPOT99=700.4ms | GAP99= 25.01s | TBT99=335.7ms | SLO(2,35,g2)= 16.2% okGP=0.052 | prem=3172 dem= 0 swp=  0.0GB rec=504611
+    [swap_grace_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.6% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=2000 t=28.9s done=9/160 run=47 wait=0 swap=0 util=35.8% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=3000 t=58.5s done=27/160 run=110 wait=0 swap=0 util=90.6% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=4000 t=95.5s done=57/160 run=53 wait=15 swap=35 util=99.9% prem=58 dem=0
+    [swap_grace_r2.0_s0] step=5000 t=132.3s done=76/160 run=42 wait=15 swap=27 util=99.0% prem=94 dem=0
+    [swap_grace_r2.0_s0] step=6000 t=167.7s done=97/160 run=63 wait=0 swap=0 util=93.0% prem=131 dem=0
+    [swap_grace_r2.0_s0] step=7000 t=188.4s done=138/160 run=22 wait=0 swap=0 util=38.7% prem=131 dem=0
+    [swap_grace_r2.0_s0] step=8000 t=203.3s done=147/160 run=13 wait=0 swap=0 util=28.9% prem=131 dem=0
+    [swap_grace_r2.0_s0] step=9000 t=218.1s done=153/160 run=7 wait=0 swap=0 util=19.5% prem=131 dem=0
+  DONE [swap_grace_r2.0_s0          ] mk=228.5s | acc=63.75% (102/160) | ok_rps=0.446 | TTFT99=97.37s | TPOT99=170.2ms | GAP99= 98.13s | TBT99=174.6ms | SLO(2,35,g2)= 57.5% okGP=0.241 | prem=131 dem= 0 swp=131.4GB rec=0
+    [static_d2_r2.0_s0] step=1000 t=7.7s done=2/160 run=21 wait=0 swap=0 util=7.1% prem=0 dem=0
+    [static_d2_r2.0_s0] step=2000 t=16.4s done=10/160 run=23 wait=0 swap=0 util=14.2% prem=0 dem=0
+    [static_d2_r2.0_s0] step=3000 t=28.1s done=11/160 run=45 wait=0 swap=0 util=30.1% prem=0 dem=0
+    [static_d2_r2.0_s0] step=4000 t=45.1s done=24/160 run=81 wait=0 swap=0 util=54.2% prem=0 dem=0
+    [static_d2_r2.0_s0] step=5000 t=67.4s done=63/160 run=88 wait=0 swap=0 util=68.8% prem=0 dem=0
+    [static_d2_r2.0_s0] step=6000 t=90.0s done=95/160 run=65 wait=0 swap=0 util=79.5% prem=0 dem=0
+    [static_d2_r2.0_s0] step=7000 t=112.3s done=114/160 run=46 wait=0 swap=0 util=77.0% prem=0 dem=0
+    [static_d2_r2.0_s0] step=8000 t=130.3s done=139/160 run=21 wait=0 swap=0 util=39.8% prem=0 dem=0
+    [static_d2_r2.0_s0] step=9000 t=140.8s done=155/160 run=5 wait=0 swap=0 util=10.4% prem=0 dem=0
+  DONE [static_d2_r2.0_s0           ] mk=143.2s | acc=54.37% (87/160) | ok_rps=0.608 | TTFT99= 0.28s | TPOT99= 23.0ms | GAP99=  0.23s | TBT99= 70.3ms | SLO(2,35,g2)=100.0% okGP=0.608 | prem=  0 dem= 0 swp=  0.0GB rec=0
+    [adm_mixloop_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.6% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=2000 t=28.9s done=9/160 run=47 wait=0 swap=0 util=35.9% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=3000 t=58.3s done=28/160 run=107 wait=0 swap=0 util=89.5% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=4000 t=112.4s done=58/160 run=73 wait=29 swap=0 util=99.8% prem=449 dem=0
+    [adm_mixloop_r2.0_s0] step=5000 t=151.9s done=73/160 run=52 wait=35 swap=0 util=99.9% prem=636 dem=0
+    [adm_mixloop_r2.0_s0] step=6000 t=191.2s done=93/160 run=67 wait=0 swap=0 util=84.5% prem=797 dem=0
+    [adm_mixloop_r2.0_s0] step=7000 t=207.4s done=137/160 run=23 wait=0 swap=0 util=19.9% prem=797 dem=0
+    [adm_mixloop_r2.0_s0] step=8000 t=218.0s done=143/160 run=17 wait=0 swap=0 util=24.0% prem=797 dem=0
+    [adm_mixloop_r2.0_s0] step=9000 t=229.3s done=144/160 run=16 wait=0 swap=0 util=30.3% prem=797 dem=0
+  DONE [adm_mixloop_r2.0_s0         ] mk=237.6s | acc=59.38% (95/160) | ok_rps=0.400 | TTFT99=34.60s | TPOT99=228.1ms | GAP99= 26.10s | TBT99=236.7ms | SLO(2,35,g2)= 32.5% okGP=0.172 | prem=797 dem= 0 swp=  0.0GB rec=161018
+    [ours_demote_oldest_r2.0_s0] step=1000 t=12.4s done=3/160 run=27 wait=0 swap=0 util=13.8% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=2000 t=28.5s done=9/160 run=47 wait=0 swap=0 util=35.3% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=3000 t=57.2s done=25/160 run=110 wait=0 swap=0 util=80.4% prem=0 dem=11
+    [ours_demote_oldest_r2.0_s0] step=4000 t=85.7s done=71/160 run=89 wait=0 swap=0 util=86.7% prem=0 dem=84
+    [ours_demote_oldest_r2.0_s0] step=5000 t=109.8s done=97/160 run=63 wait=0 swap=0 util=91.7% prem=0 dem=84
+    [ours_demote_oldest_r2.0_s0] step=6000 t=134.5s done=116/160 run=44 wait=0 swap=0 util=82.0% prem=0 dem=84
+    [ours_demote_oldest_r2.0_s0] step=7000 t=150.1s done=154/160 run=6 wait=0 swap=0 util=11.9% prem=0 dem=84
+  DONE [ours_demote_oldest_r2.0_s0  ] mk=154.7s | acc=58.75% (94/160) | ok_rps=0.608 | TTFT99= 0.49s | TPOT99= 31.7ms | GAP99=  0.33s | TBT99= 98.1ms | SLO(2,35,g2)=100.0% okGP=0.608 | prem=  0 dem=84 swp=  0.0GB rec=0
+    [ours_demote_rand_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.7% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=2000 t=28.9s done=9/160 run=47 wait=0 swap=0 util=35.8% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=3000 t=57.8s done=25/160 run=110 wait=0 swap=0 util=82.0% prem=0 dem=34
+    [ours_demote_rand_r2.0_s0] step=4000 t=84.9s done=75/160 run=85 wait=0 swap=0 util=83.2% prem=0 dem=94
+    [ours_demote_rand_r2.0_s0] step=5000 t=108.8s done=98/160 run=62 wait=0 swap=0 util=89.8% prem=0 dem=94
+    [ours_demote_rand_r2.0_s0] step=6000 t=132.4s done=121/160 run=39 wait=0 swap=0 util=72.4% prem=0 dem=94
+    [ours_demote_rand_r2.0_s0] step=7000 t=148.0s done=152/160 run=8 wait=0 swap=0 util=16.1% prem=0 dem=94
+  DONE [ours_demote_rand_r2.0_s0    ] mk=152.4s | acc=59.38% (95/160) | ok_rps=0.623 | TTFT99= 0.49s | TPOT99= 31.6ms | GAP99=  0.33s | TBT99= 98.2ms | SLO(2,35,g2)=100.0% okGP=0.623 | prem=  0 dem=94 swp=  0.0GB rec=0
+
+ALL DONE -> /work/results_gh200/serving_v2_fair_r20_s0.json
+=== START CAP=8192 n=300 (adm_d3, adm_d2) ===
+Loading ByteDance/Ouro-1.4B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:   0%|          | 1/269 [00:00<03:52,  1.15it/s]Loading weights:   1%|▏         | 4/269 [00:01<01:44,  2.54it/s]Loading weights:   6%|▌         | 15/269 [00:01<00:20, 12.13it/s]Loading weights:   8%|▊         | 21/269 [00:01<00:15, 16.13it/s]Loading weights:  11%|█         | 29/269 [00:02<00:10, 23.63it/s]Loading weights:  13%|█▎        | 35/269 [00:02<00:08, 28.92it/s]Loading weights:  15%|█▌        | 41/269 [00:02<00:08, 28.06it/s]Loading weights:  19%|█▊        | 50/269 [00:02<00:06, 35.86it/s]Loading weights:  21%|██        | 56/269 [00:02<00:06, 34.86it/s]Loading weights:  24%|██▍       | 64/269 [00:02<00:05, 38.19it/s]Loading weights:  28%|██▊       | 74/269 [00:03<00:04, 45.28it/s]Loading weights:  32%|███▏      | 86/269 [00:03<00:03, 54.57it/s]Loading weights:  36%|███▌      | 96/269 [00:03<00:02, 58.54it/s]Loading weights:  38%|███▊      | 103/269 [00:03<00:02, 59.27it/s]Loading weights:  41%|████      | 110/269 [00:03<00:02, 53.38it/s]Loading weights:  44%|████▍     | 118/269 [00:03<00:03, 49.75it/s]Loading weights:  48%|████▊     | 128/269 [00:04<00:02, 52.65it/s]Loading weights:  50%|████▉     | 134/269 [00:04<00:02, 46.48it/s]Loading weights:  52%|█████▏    | 140/269 [00:04<00:02, 46.95it/s]Loading weights:  56%|█████▌    | 151/269 [00:04<00:01, 59.95it/s]Loading weights:  61%|██████    | 163/269 [00:04<00:01, 64.32it/s]Loading weights:  64%|██████▍   | 172/269 [00:04<00:01, 65.39it/s]Loading weights:  67%|██████▋   | 180/269 [00:04<00:01, 67.90it/s]Loading weights:  70%|██████▉   | 188/269 [00:05<00:01, 53.60it/s]Loading weights:  72%|███████▏  | 194/269 [00:05<00:01, 51.96it/s]Loading weights:  74%|███████▍  | 200/269 [00:05<00:01, 42.06it/s]Loading weights:  77%|███████▋  | 206/269 [00:05<00:01, 43.24it/s]Loading weights:  81%|████████  | 217/269 [00:05<00:01, 49.24it/s]Loading weights:  83%|████████▎ | 223/269 [00:05<00:00, 50.57it/s]Loading weights:  88%|████████▊ | 238/269 [00:06<00:00, 63.79it/s]Loading weights:  91%|█████████ | 245/269 [00:06<00:00, 55.37it/s]Loading weights:  93%|█████████▎| 251/269 [00:06<00:00, 48.41it/s]Loading weights:  96%|█████████▋| 259/269 [00:06<00:00, 49.88it/s]Loading weights:  99%|█████████▊| 265/269 [00:06<00:00, 43.15it/s]Loading weights: 100%|██████████| 269/269 [00:06<00:00, 39.53it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2129.36it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2999.50it/s]
+Model=ByteDance/Ouro-1.4B-Thinking | n=300 | B=16 | cap=8192 | pages=25500 (74.7 GiB)

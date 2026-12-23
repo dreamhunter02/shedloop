@@ -1,0 +1,317 @@
+Loading ByteDance/Ouro-1.4B-Thinking ...
+/usr/local/lib/python3.14/dist-packages/transformers/configuration_utils.py:732: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+/usr/local/lib/python3.14/dist-packages/transformers/modeling_rope_utils.py:1182: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[ERROR] `past_key_values` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+[ERROR] `past_key_values` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+[ERROR] `cache_position` is part of OuroForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/ByteDance/Ouro_hyphen_1_dot_4B_hyphen_Thinking/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/modeling_ouro.py.
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights:   0%|          | 1/269 [00:00<03:52,  1.15it/s]Loading weights:   1%|▏         | 4/269 [00:01<01:44,  2.53it/s]Loading weights:   7%|▋         | 18/269 [00:01<00:18, 13.85it/s]Loading weights:   8%|▊         | 22/269 [00:02<00:14, 16.58it/s]Loading weights:  11%|█         | 29/269 [00:02<00:10, 23.00it/s]Loading weights:  13%|█▎        | 34/269 [00:02<00:08, 27.03it/s]Loading weights:  15%|█▍        | 40/269 [00:02<00:07, 31.29it/s]Loading weights:  17%|█▋        | 45/269 [00:02<00:06, 32.81it/s]Loading weights:  19%|█▉        | 51/269 [00:02<00:05, 37.61it/s]Loading weights:  21%|██        | 56/269 [00:02<00:06, 33.90it/s]Loading weights:  24%|██▍       | 64/269 [00:02<00:05, 37.95it/s]Loading weights:  28%|██▊       | 74/269 [00:03<00:04, 46.09it/s]Loading weights:  32%|███▏      | 86/269 [00:03<00:03, 55.33it/s]Loading weights:  36%|███▌      | 96/269 [00:03<00:02, 59.54it/s]Loading weights:  38%|███▊      | 103/269 [00:03<00:02, 60.07it/s]Loading weights:  41%|████      | 110/269 [00:03<00:02, 53.73it/s]Loading weights:  44%|████▍     | 118/269 [00:03<00:03, 49.93it/s]Loading weights:  48%|████▊     | 128/269 [00:04<00:02, 52.68it/s]Loading weights:  50%|████▉     | 134/269 [00:04<00:02, 46.44it/s]Loading weights:  52%|█████▏    | 140/269 [00:04<00:02, 47.06it/s]Loading weights:  56%|█████▌    | 151/269 [00:04<00:01, 59.83it/s]Loading weights:  60%|██████    | 162/269 [00:04<00:01, 62.16it/s]Loading weights:  64%|██████▍   | 172/269 [00:04<00:01, 65.82it/s]Loading weights:  67%|██████▋   | 180/269 [00:04<00:01, 68.18it/s]Loading weights:  70%|██████▉   | 188/269 [00:05<00:01, 53.75it/s]Loading weights:  72%|███████▏  | 194/269 [00:05<00:01, 51.98it/s]Loading weights:  74%|███████▍  | 200/269 [00:05<00:01, 41.99it/s]Loading weights:  77%|███████▋  | 206/269 [00:05<00:01, 42.86it/s]Loading weights:  81%|████████  | 217/269 [00:05<00:01, 49.26it/s]Loading weights:  83%|████████▎ | 223/269 [00:05<00:00, 50.56it/s]Loading weights:  88%|████████▊ | 238/269 [00:06<00:00, 64.04it/s]Loading weights:  91%|█████████ | 245/269 [00:06<00:00, 56.15it/s]Loading weights:  93%|█████████▎| 251/269 [00:06<00:00, 48.68it/s]Loading weights:  97%|█████████▋| 260/269 [00:06<00:00, 51.87it/s]Loading weights:  99%|█████████▉| 266/269 [00:06<00:00, 39.95it/s]Loading weights: 100%|██████████| 269/269 [00:06<00:00, 39.45it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2023.79it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1975.52it/s]
+  Allocated Grace pinned swap pool: 16000 pages (46.9 GiB) in 2.2s
+Loaded 160 MATH-500 items | max_p=452 | pages=24000 (70.3 GiB) | eos=2
+
+=== RATE=1.2 rps | SEED=0 | CV=2.0 | last_arr=125.1s ===
+    [queue_d3_r1.2_s0] step=500 t=5.4s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=1000 t=11.2s done=2/160 run=20 wait=0 swap=0 util=9.6% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=1500 t=17.2s done=4/160 run=19 wait=0 swap=0 util=16.2% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=2000 t=24.5s done=9/160 run=23 wait=0 swap=0 util=20.8% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=2500 t=31.9s done=10/160 run=25 wait=0 swap=0 util=28.7% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=3000 t=40.9s done=13/160 run=34 wait=0 swap=0 util=36.8% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=3500 t=51.3s done=16/160 run=42 wait=0 swap=0 util=49.9% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=4000 t=64.0s done=23/160 run=62 wait=0 swap=0 util=63.0% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=4500 t=79.0s done=34/160 run=82 wait=0 swap=0 util=72.3% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=5000 t=93.8s done=52/160 run=83 wait=0 swap=0 util=85.9% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=5500 t=108.1s done=70/160 run=65 wait=15 swap=0 util=93.5% prem=0 dem=0
+    [queue_d3_r1.2_s0] step=6000 t=122.9s done=77/160 run=54 wait=28 swap=0 util=98.2% prem=4 dem=0
+    [queue_d3_r1.2_s0] step=6500 t=137.6s done=84/160 run=44 wait=32 swap=0 util=98.3% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=7000 t=154.1s done=96/160 run=64 wait=0 swap=0 util=84.5% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=7500 t=167.6s done=105/160 run=55 wait=0 swap=0 util=82.6% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=8000 t=180.2s done=125/160 run=35 wait=0 swap=0 util=66.7% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=8500 t=189.4s done=137/160 run=23 wait=0 swap=0 util=44.2% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=9000 t=197.1s done=145/160 run=15 wait=0 swap=0 util=26.0% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=9500 t=204.2s done=148/160 run=12 wait=0 swap=0 util=25.6% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=10000 t=211.5s done=151/160 run=9 wait=0 swap=0 util=22.8% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=10500 t=219.2s done=151/160 run=9 wait=0 swap=0 util=26.4% prem=7 dem=0
+    [queue_d3_r1.2_s0] step=11000 t=227.3s done=151/160 run=9 wait=0 swap=0 util=29.9% prem=7 dem=0
+  DONE [queue_d3_r1.2_s0] mk=227.6s | acc=63.75% (102/160) | rps=0.703 | ok_rps=0.448 | TTFT p99=104.22s | TPOT p99=30.5ms | prem=7 dem=0 swp=0.0GB rec=15696 | tok_d=3.00 step_d=3.00 | w/ok=12,132
+    [recompute_d3_r1.2_s0] step=500 t=5.3s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=1000 t=11.1s done=2/160 run=20 wait=0 swap=0 util=9.5% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=1500 t=16.9s done=5/160 run=18 wait=0 swap=0 util=14.9% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=2000 t=23.9s done=9/160 run=21 wait=0 swap=0 util=20.1% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=2500 t=31.2s done=12/160 run=23 wait=0 swap=0 util=24.6% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=3000 t=39.5s done=14/160 run=31 wait=0 swap=0 util=33.3% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=3500 t=49.4s done=15/160 run=41 wait=0 swap=0 util=47.5% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=4000 t=61.4s done=22/160 run=56 wait=0 swap=0 util=59.8% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=4500 t=75.7s done=33/160 run=72 wait=0 swap=0 util=64.6% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=5000 t=91.3s done=50/160 run=85 wait=0 swap=0 util=82.7% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=5500 t=106.8s done=67/160 run=83 wait=0 swap=0 util=94.3% prem=0 dem=0
+    [recompute_d3_r1.2_s0] step=6000 t=124.1s done=83/160 run=76 wait=0 swap=0 util=99.7% prem=23 dem=0
+    [recompute_d3_r1.2_s0] step=6500 t=148.5s done=90/160 run=70 wait=0 swap=0 util=99.6% prem=145 dem=0
+    [recompute_d3_r1.2_s0] step=7000 t=167.8s done=101/160 run=59 wait=0 swap=0 util=89.6% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=7500 t=180.9s done=118/160 run=42 wait=0 swap=0 util=72.0% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=8000 t=192.6s done=130/160 run=30 wait=0 swap=0 util=61.2% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=8500 t=202.0s done=142/160 run=18 wait=0 swap=0 util=36.9% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=9000 t=209.2s done=150/160 run=10 wait=0 swap=0 util=18.8% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=9500 t=215.9s done=150/160 run=10 wait=0 swap=0 util=22.7% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=10000 t=223.2s done=151/160 run=9 wait=0 swap=0 util=23.8% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=10500 t=230.9s done=151/160 run=9 wait=0 swap=0 util=27.3% prem=203 dem=0
+    [recompute_d3_r1.2_s0] step=11000 t=237.7s done=155/160 run=5 wait=0 swap=0 util=16.3% prem=203 dem=0
+  DONE [recompute_d3_r1.2_s0] mk=238.7s | acc=63.12% (101/160) | rps=0.670 | ok_rps=0.423 | TTFT p99=62.55s | TPOT p99=37.0ms | prem=203 dem=0 swp=0.0GB rec=44915 | tok_d=3.00 step_d=3.00 | w/ok=12,876
+    [swap_grace_r1.2_s0] step=500 t=5.3s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=1000 t=11.1s done=2/160 run=20 wait=0 swap=0 util=9.5% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=1500 t=17.0s done=5/160 run=18 wait=0 swap=0 util=14.9% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=2000 t=23.9s done=9/160 run=21 wait=0 swap=0 util=20.1% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=2500 t=31.3s done=11/160 run=24 wait=0 swap=0 util=26.4% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=3000 t=39.8s done=14/160 run=33 wait=0 swap=0 util=33.6% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=3500 t=49.8s done=16/160 run=42 wait=0 swap=0 util=47.4% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=4000 t=61.7s done=22/160 run=57 wait=0 swap=0 util=60.2% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=4500 t=76.2s done=32/160 run=74 wait=0 swap=0 util=68.0% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=5000 t=91.8s done=52/160 run=83 wait=0 swap=0 util=83.3% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=5500 t=107.3s done=66/160 run=84 wait=0 swap=0 util=98.2% prem=0 dem=0
+    [swap_grace_r1.2_s0] step=6000 t=124.9s done=79/160 run=66 wait=9 swap=5 util=98.1% prem=6 dem=0
+    [swap_grace_r1.2_s0] step=6500 t=141.1s done=93/160 run=50 wait=10 swap=7 util=98.7% prem=9 dem=0
+    [swap_grace_r1.2_s0] step=7000 t=158.1s done=99/160 run=43 wait=10 swap=8 util=98.4% prem=13 dem=0
+    [swap_grace_r1.2_s0] step=7500 t=175.5s done=116/160 run=44 wait=0 swap=0 util=92.0% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=8000 t=188.7s done=126/160 run=34 wait=0 swap=0 util=77.5% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=8500 t=198.5s done=143/160 run=17 wait=0 swap=0 util=39.3% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=9000 t=205.5s done=153/160 run=7 wait=0 swap=0 util=12.6% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=9500 t=211.3s done=155/160 run=5 wait=0 swap=0 util=10.3% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=10000 t=216.2s done=156/160 run=4 wait=0 swap=0 util=8.6% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=10500 t=221.3s done=156/160 run=4 wait=0 swap=0 util=10.2% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=11000 t=226.6s done=156/160 run=4 wait=0 swap=0 util=11.7% prem=14 dem=0
+    [swap_grace_r1.2_s0] step=11500 t=231.9s done=156/160 run=4 wait=0 swap=0 util=13.3% prem=14 dem=0
+  DONE [swap_grace_r1.2_s0] mk=232.2s | acc=62.50% (100/160) | rps=0.689 | ok_rps=0.431 | TTFT p99=60.14s | TPOT p99=38.0ms | prem=14 dem=0 swp=64.1GB rec=0 | tok_d=3.00 step_d=3.00 | w/ok=11,736
+    [static_d2_r1.2_s0] step=500 t=3.2s done=0/160 run=6 wait=0 swap=0 util=1.2% prem=0 dem=0
+    [static_d2_r1.2_s0] step=1000 t=6.8s done=2/160 run=13 wait=0 swap=0 util=3.9% prem=0 dem=0
+    [static_d2_r1.2_s0] step=1500 t=10.7s done=4/160 run=18 wait=0 swap=0 util=7.3% prem=0 dem=0
+    [static_d2_r1.2_s0] step=2000 t=14.6s done=7/160 run=16 wait=0 swap=0 util=10.1% prem=0 dem=0
+    [static_d2_r1.2_s0] step=2500 t=18.6s done=11/160 run=14 wait=0 swap=0 util=11.4% prem=0 dem=0
+    [static_d2_r1.2_s0] step=3000 t=23.3s done=11/160 run=19 wait=0 swap=0 util=16.4% prem=0 dem=0
+    [static_d2_r1.2_s0] step=3500 t=28.1s done=14/160 run=19 wait=0 swap=0 util=17.9% prem=0 dem=0
+    [static_d2_r1.2_s0] step=4000 t=33.3s done=15/160 run=21 wait=0 swap=0 util=21.7% prem=0 dem=0
+    [static_d2_r1.2_s0] step=4500 t=38.9s done=18/160 run=26 wait=0 swap=0 util=23.4% prem=0 dem=0
+    [static_d2_r1.2_s0] step=5000 t=44.2s done=24/160 run=23 wait=0 swap=0 util=21.6% prem=0 dem=0
+    [static_d2_r1.2_s0] step=5500 t=50.2s done=27/160 run=31 wait=0 swap=0 util=26.3% prem=0 dem=0
+    [static_d2_r1.2_s0] step=6000 t=56.4s done=32/160 run=34 wait=0 swap=0 util=28.0% prem=0 dem=0
+    [static_d2_r1.2_s0] step=6500 t=63.9s done=34/160 run=51 wait=0 swap=0 util=38.0% prem=0 dem=0
+    [static_d2_r1.2_s0] step=7000 t=71.7s done=43/160 run=56 wait=0 swap=0 util=40.8% prem=0 dem=0
+    [static_d2_r1.2_s0] step=7500 t=80.5s done=55/160 run=65 wait=0 swap=0 util=48.2% prem=0 dem=0
+    [static_d2_r1.2_s0] step=8000 t=90.2s done=67/160 run=68 wait=0 swap=0 util=59.6% prem=0 dem=0
+    [static_d2_r1.2_s0] step=8500 t=99.4s done=84/160 run=53 wait=0 swap=0 util=54.5% prem=0 dem=0
+    [static_d2_r1.2_s0] step=9000 t=109.0s done=92/160 run=58 wait=0 swap=0 util=60.0% prem=0 dem=0
+    [static_d2_r1.2_s0] step=9500 t=117.8s done=108/160 run=46 wait=0 swap=0 util=51.1% prem=0 dem=0
+    [static_d2_r1.2_s0] step=10000 t=126.6s done=114/160 run=46 wait=0 swap=0 util=56.3% prem=0 dem=0
+    [static_d2_r1.2_s0] step=10500 t=135.1s done=127/160 run=33 wait=0 swap=0 util=46.8% prem=0 dem=0
+    [static_d2_r1.2_s0] step=11000 t=142.0s done=137/160 run=23 wait=0 swap=0 util=35.0% prem=0 dem=0
+    [static_d2_r1.2_s0] step=11500 t=148.5s done=143/160 run=17 wait=0 swap=0 util=28.1% prem=0 dem=0
+    [static_d2_r1.2_s0] step=12000 t=153.6s done=150/160 run=10 wait=0 swap=0 util=16.5% prem=0 dem=0
+    [static_d2_r1.2_s0] step=12500 t=158.0s done=154/160 run=6 wait=0 swap=0 util=11.3% prem=0 dem=0
+    [static_d2_r1.2_s0] step=13000 t=162.0s done=157/160 run=3 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [static_d2_r1.2_s0] step=13500 t=165.4s done=159/160 run=1 wait=0 swap=0 util=2.2% prem=0 dem=0
+  DONE [static_d2_r1.2_s0] mk=166.8s | acc=54.37% (87/160) | rps=0.959 | ok_rps=0.521 | TTFT p99=0.24s | TPOT p99=19.3ms | prem=0 dem=0 swp=0.0GB rec=0 | tok_d=2.00 step_d=2.00 | w/ok=9,458
+    [adm_mixloop_r1.2_s0] step=500 t=5.3s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=1000 t=11.1s done=2/160 run=20 wait=0 swap=0 util=9.5% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=1500 t=17.0s done=4/160 run=19 wait=0 swap=0 util=16.1% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=2000 t=24.2s done=8/160 run=23 wait=0 swap=0 util=21.8% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=2500 t=31.8s done=10/160 run=25 wait=0 swap=0 util=28.5% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=3000 t=40.7s done=13/160 run=34 wait=0 swap=0 util=36.5% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=3500 t=51.1s done=15/160 run=43 wait=0 swap=0 util=51.2% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=4000 t=64.0s done=21/160 run=64 wait=0 swap=0 util=66.2% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=4500 t=79.0s done=34/160 run=82 wait=0 swap=0 util=69.5% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=5000 t=93.7s done=53/160 run=82 wait=0 swap=0 util=81.4% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=5500 t=108.5s done=73/160 run=77 wait=0 swap=0 util=87.2% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=6000 t=123.4s done=86/160 run=73 wait=0 swap=0 util=99.2% prem=0 dem=0
+    [adm_mixloop_r1.2_s0] step=6500 t=138.6s done=100/160 run=60 wait=0 swap=0 util=97.8% prem=3 dem=0
+    [adm_mixloop_r1.2_s0] step=7000 t=153.0s done=114/160 run=46 wait=0 swap=0 util=81.4% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=7500 t=165.6s done=125/160 run=35 wait=0 swap=0 util=71.4% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=8000 t=177.3s done=131/160 run=29 wait=0 swap=0 util=62.0% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=8500 t=186.3s done=141/160 run=19 wait=0 swap=0 util=38.5% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=9000 t=191.9s done=150/160 run=10 wait=0 swap=0 util=17.4% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=9500 t=196.7s done=153/160 run=7 wait=0 swap=0 util=13.2% prem=4 dem=0
+    [adm_mixloop_r1.2_s0] step=10000 t=200.9s done=158/160 run=2 wait=0 swap=0 util=4.2% prem=4 dem=0
+  DONE [adm_mixloop_r1.2_s0] mk=203.0s | acc=61.88% (99/160) | rps=0.788 | ok_rps=0.488 | TTFT p99=86.16s | TPOT p99=30.4ms | prem=4 dem=0 swp=0.0GB rec=10192 | tok_d=2.72 step_d=2.83 | w/ok=11,073
+    [ours_demote_oldest_r1.2_s0] step=500 t=5.3s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=1000 t=11.1s done=2/160 run=20 wait=0 swap=0 util=9.5% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=1500 t=16.9s done=5/160 run=18 wait=0 swap=0 util=14.9% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=2000 t=23.9s done=9/160 run=21 wait=0 swap=0 util=20.1% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=2500 t=31.2s done=12/160 run=23 wait=0 swap=0 util=24.6% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=3000 t=39.5s done=14/160 run=31 wait=0 swap=0 util=33.3% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=3500 t=49.3s done=15/160 run=41 wait=0 swap=0 util=47.5% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=4000 t=61.3s done=22/160 run=56 wait=0 swap=0 util=59.7% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=4500 t=75.7s done=32/160 run=73 wait=0 swap=0 util=67.2% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=5000 t=90.9s done=48/160 run=87 wait=0 swap=0 util=84.3% prem=0 dem=0
+    [ours_demote_oldest_r1.2_s0] step=5500 t=104.6s done=67/160 run=78 wait=0 swap=0 util=76.8% prem=0 dem=23
+    [ours_demote_oldest_r1.2_s0] step=6000 t=118.1s done=81/160 run=73 wait=0 swap=0 util=78.4% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=6500 t=131.4s done=98/160 run=62 wait=0 swap=0 util=82.4% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=7000 t=144.4s done=113/160 run=47 wait=0 swap=0 util=72.4% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=7500 t=156.1s done=128/160 run=32 wait=0 swap=0 util=57.8% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=8000 t=166.9s done=132/160 run=28 wait=0 swap=0 util=59.3% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=8500 t=175.8s done=144/160 run=16 wait=0 swap=0 util=34.3% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=9000 t=181.7s done=153/160 run=7 wait=0 swap=0 util=12.7% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=9500 t=185.8s done=155/160 run=5 wait=0 swap=0 util=9.9% prem=0 dem=38
+    [ours_demote_oldest_r1.2_s0] step=10000 t=189.6s done=157/160 run=3 wait=0 swap=0 util=6.5% prem=0 dem=38
+  DONE [ours_demote_oldest_r1.2_s0] mk=190.7s | acc=60.00% (96/160) | rps=0.839 | ok_rps=0.503 | TTFT p99=0.39s | TPOT p99=30.0ms | prem=0 dem=38 swp=0.0GB rec=0 | tok_d=2.63 step_d=2.85 | w/ok=10,669
+    [ours_demote_rand_r1.2_s0] step=500 t=5.3s done=0/160 run=13 wait=0 swap=0 util=3.5% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=1000 t=11.0s done=2/160 run=20 wait=0 swap=0 util=9.5% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=1500 t=17.0s done=4/160 run=19 wait=0 swap=0 util=16.1% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=2000 t=24.1s done=8/160 run=23 wait=0 swap=0 util=21.8% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=2500 t=31.4s done=12/160 run=23 wait=0 swap=0 util=25.0% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=3000 t=40.0s done=14/160 run=33 wait=0 swap=0 util=34.0% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=3500 t=49.9s done=16/160 run=42 wait=0 swap=0 util=47.8% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=4000 t=61.9s done=22/160 run=57 wait=0 swap=0 util=60.7% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=4500 t=76.1s done=33/160 run=73 wait=0 swap=0 util=65.6% prem=0 dem=0
+    [ours_demote_rand_r1.2_s0] step=5000 t=91.2s done=48/160 run=87 wait=0 swap=0 util=75.7% prem=0 dem=29
+    [ours_demote_rand_r1.2_s0] step=5500 t=104.9s done=68/160 run=77 wait=0 swap=0 util=82.0% prem=0 dem=29
+    [ours_demote_rand_r1.2_s0] step=6000 t=118.7s done=79/160 run=76 wait=0 swap=0 util=83.6% prem=0 dem=42
+    [ours_demote_rand_r1.2_s0] step=6500 t=132.2s done=93/160 run=67 wait=0 swap=0 util=81.3% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=7000 t=144.7s done=111/160 run=49 wait=0 swap=0 util=69.2% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=7500 t=155.7s done=124/160 run=36 wait=0 swap=0 util=56.8% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=8000 t=164.2s done=131/160 run=29 wait=0 swap=0 util=52.1% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=8500 t=171.3s done=142/160 run=18 wait=0 swap=0 util=33.5% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=9000 t=176.6s done=153/160 run=7 wait=0 swap=0 util=12.4% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=9500 t=181.1s done=154/160 run=6 wait=0 swap=0 util=12.0% prem=0 dem=53
+    [ours_demote_rand_r1.2_s0] step=10000 t=184.9s done=158/160 run=2 wait=0 swap=0 util=4.3% prem=0 dem=53
+  DONE [ours_demote_rand_r1.2_s0] mk=185.9s | acc=58.75% (94/160) | rps=0.861 | ok_rps=0.506 | TTFT p99=0.40s | TPOT p99=29.9ms | prem=0 dem=53 swp=0.0GB rec=0 | tok_d=2.54 step_d=2.73 | w/ok=10,755
+
+=== RATE=2.0 rps | SEED=0 | CV=2.0 | last_arr=75.1s ===
+    [queue_d3_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=1000 t=12.4s done=3/160 run=27 wait=0 swap=0 util=13.8% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=1500 t=19.2s done=7/160 run=28 wait=0 swap=0 util=21.5% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=2000 t=28.5s done=10/160 run=46 wait=0 swap=0 util=33.8% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=2500 t=41.0s done=16/160 run=80 wait=0 swap=0 util=54.2% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=3000 t=57.1s done=25/160 run=110 wait=0 swap=0 util=88.6% prem=0 dem=0
+    [queue_d3_r2.0_s0] step=3500 t=72.5s done=50/160 run=80 wait=29 swap=0 util=98.6% prem=5 dem=0
+    [queue_d3_r2.0_s0] step=4000 t=87.7s done=65/160 run=58 wait=37 swap=0 util=98.6% prem=12 dem=0
+    [queue_d3_r2.0_s0] step=4500 t=102.0s done=76/160 run=45 wait=39 swap=0 util=92.0% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=5000 t=116.8s done=85/160 run=48 wait=27 swap=0 util=89.0% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=5500 t=130.4s done=91/160 run=42 wait=27 swap=0 util=89.4% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=6000 t=145.1s done=106/160 run=54 wait=0 swap=0 util=70.9% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=6500 t=156.2s done=124/160 run=36 wait=0 swap=0 util=56.0% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=7000 t=165.1s done=139/160 run=21 wait=0 swap=0 util=32.5% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=7500 t=173.2s done=141/160 run=19 wait=0 swap=0 util=37.6% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=8000 t=182.0s done=142/160 run=18 wait=0 swap=0 util=43.0% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=8500 t=191.1s done=145/160 run=15 wait=0 swap=0 util=41.4% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=9000 t=198.4s done=153/160 run=7 wait=0 swap=0 util=19.5% prem=14 dem=0
+    [queue_d3_r2.0_s0] step=9500 t=204.8s done=153/160 run=7 wait=0 swap=0 util=22.2% prem=14 dem=0
+  DONE [queue_d3_r2.0_s0] mk=207.4s | acc=65.62% (105/160) | rps=0.772 | ok_rps=0.506 | TTFT p99=80.25s | TPOT p99=32.6ms | prem=14 dem=0 swp=0.0GB rec=21344 | tok_d=3.00 step_d=3.00 | w/ok=11,488
+    [recompute_d3_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=1000 t=12.4s done=3/160 run=27 wait=0 swap=0 util=13.8% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=1500 t=19.2s done=7/160 run=28 wait=0 swap=0 util=21.5% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=2000 t=28.5s done=10/160 run=46 wait=0 swap=0 util=33.8% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=2500 t=41.0s done=16/160 run=80 wait=0 swap=0 util=54.2% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=3000 t=56.9s done=26/160 run=109 wait=0 swap=0 util=86.9% prem=0 dem=0
+    [recompute_d3_r2.0_s0] step=3500 t=82.3s done=48/160 run=89 wait=23 swap=0 util=99.9% prem=124 dem=0
+    [recompute_d3_r2.0_s0] step=4000 t=110.3s done=60/160 run=62 wait=38 swap=0 util=99.9% prem=301 dem=0
+    [recompute_d3_r2.0_s0] step=4500 t=137.5s done=71/160 run=69 wait=20 swap=0 util=99.9% prem=439 dem=0
+    [recompute_d3_r2.0_s0] step=5000 t=163.1s done=77/160 run=48 wait=35 swap=0 util=99.9% prem=592 dem=0
+    [recompute_d3_r2.0_s0] step=5500 t=186.4s done=85/160 run=57 wait=18 swap=0 util=99.9% prem=683 dem=0
+    [recompute_d3_r2.0_s0] step=6000 t=205.1s done=99/160 run=61 wait=0 swap=0 util=86.9% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=6500 t=216.4s done=125/160 run=35 wait=0 swap=0 util=52.3% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=7000 t=224.5s done=139/160 run=21 wait=0 swap=0 util=29.7% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=7500 t=232.1s done=144/160 run=16 wait=0 swap=0 util=29.3% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=8000 t=239.8s done=144/160 run=16 wait=0 swap=0 util=35.6% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=8500 t=247.4s done=147/160 run=13 wait=0 swap=0 util=31.9% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=9000 t=255.1s done=148/160 run=12 wait=0 swap=0 util=34.2% prem=720 dem=0
+    [recompute_d3_r2.0_s0] step=9500 t=262.7s done=152/160 run=8 wait=0 swap=0 util=25.1% prem=720 dem=0
+  DONE [recompute_d3_r2.0_s0] mk=267.6s | acc=61.88% (99/160) | rps=0.598 | ok_rps=0.370 | TTFT p99=142.53s | TPOT p99=52.9ms | prem=720 dem=0 swp=0.0GB rec=138586 | tok_d=3.00 step_d=3.00 | w/ok=15,898
+    [swap_grace_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.6% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=1500 t=19.3s done=6/160 run=29 wait=0 swap=0 util=22.8% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=2000 t=28.9s done=9/160 run=47 wait=0 swap=0 util=35.8% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=2500 t=42.1s done=15/160 run=83 wait=0 swap=0 util=57.9% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=3000 t=58.6s done=28/160 run=109 wait=0 swap=0 util=90.1% prem=0 dem=0
+    [swap_grace_r2.0_s0] step=3500 t=79.5s done=46/160 run=96 wait=10 swap=8 util=99.3% prem=11 dem=0
+    [swap_grace_r2.0_s0] step=4000 t=97.1s done=65/160 run=71 wait=10 swap=14 util=98.9% prem=18 dem=0
+    [swap_grace_r2.0_s0] step=4500 t=115.9s done=79/160 run=55 wait=10 swap=16 util=99.5% prem=26 dem=0
+    [swap_grace_r2.0_s0] step=5000 t=132.4s done=83/160 run=46 wait=10 swap=21 util=98.7% prem=31 dem=0
+    [swap_grace_r2.0_s0] step=5500 t=149.3s done=87/160 run=39 wait=10 swap=24 util=97.4% prem=36 dem=0
+    [swap_grace_r2.0_s0] step=6000 t=164.7s done=91/160 run=34 wait=11 swap=24 util=98.5% prem=38 dem=0
+    [swap_grace_r2.0_s0] step=6500 t=183.6s done=106/160 run=34 wait=11 swap=9 util=98.5% prem=41 dem=0
+    [swap_grace_r2.0_s0] step=7000 t=200.5s done=127/160 run=33 wait=0 swap=0 util=71.8% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=7500 t=208.7s done=147/160 run=13 wait=0 swap=0 util=16.2% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=8000 t=213.9s done=153/160 run=7 wait=0 swap=0 util=7.3% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=8500 t=219.0s done=154/160 run=6 wait=0 swap=0 util=8.6% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=9000 t=224.4s done=155/160 run=5 wait=0 swap=0 util=9.2% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=9500 t=229.9s done=155/160 run=5 wait=0 swap=0 util=11.1% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=10000 t=235.7s done=155/160 run=5 wait=0 swap=0 util=13.1% prem=42 dem=0
+    [swap_grace_r2.0_s0] step=10500 t=241.8s done=155/160 run=5 wait=0 swap=0 util=15.0% prem=42 dem=0
+  DONE [swap_grace_r2.0_s0] mk=246.3s | acc=60.62% (97/160) | rps=0.649 | ok_rps=0.394 | TTFT p99=127.56s | TPOT p99=54.0ms | prem=42 dem=0 swp=165.2GB rec=3568 | tok_d=3.00 step_d=3.00 | w/ok=12,462
+    [static_d2_r2.0_s0] step=500 t=3.7s done=0/160 run=15 wait=0 swap=0 util=2.7% prem=0 dem=0
+    [static_d2_r2.0_s0] step=1000 t=7.7s done=1/160 run=22 wait=0 swap=0 util=7.6% prem=0 dem=0
+    [static_d2_r2.0_s0] step=1500 t=11.8s done=8/160 run=20 wait=0 swap=0 util=9.4% prem=0 dem=0
+    [static_d2_r2.0_s0] step=2000 t=16.3s done=11/160 run=22 wait=0 swap=0 util=13.2% prem=0 dem=0
+    [static_d2_r2.0_s0] step=2500 t=21.2s done=13/160 run=27 wait=0 swap=0 util=17.5% prem=0 dem=0
+    [static_d2_r2.0_s0] step=3000 t=26.9s done=13/160 run=34 wait=0 swap=0 util=26.4% prem=0 dem=0
+    [static_d2_r2.0_s0] step=3500 t=34.1s done=19/160 run=47 wait=0 swap=0 util=34.1% prem=0 dem=0
+    [static_d2_r2.0_s0] step=4000 t=43.4s done=24/160 run=75 wait=0 swap=0 util=50.2% prem=0 dem=0
+    [static_d2_r2.0_s0] step=4500 t=54.5s done=37/160 run=98 wait=0 swap=0 util=62.0% prem=0 dem=0
+    [static_d2_r2.0_s0] step=5000 t=65.5s done=59/160 run=91 wait=0 swap=0 util=67.6% prem=0 dem=0
+    [static_d2_r2.0_s0] step=5500 t=76.8s done=76/160 run=84 wait=0 swap=0 util=78.5% prem=0 dem=0
+    [static_d2_r2.0_s0] step=6000 t=87.7s done=95/160 run=65 wait=0 swap=0 util=76.7% prem=0 dem=0
+    [static_d2_r2.0_s0] step=6500 t=98.9s done=105/160 run=55 wait=0 swap=0 util=79.5% prem=0 dem=0
+    [static_d2_r2.0_s0] step=7000 t=109.7s done=114/160 run=46 wait=0 swap=0 util=74.9% prem=0 dem=0
+    [static_d2_r2.0_s0] step=7500 t=119.5s done=125/160 run=35 wait=0 swap=0 util=62.8% prem=0 dem=0
+    [static_d2_r2.0_s0] step=8000 t=128.1s done=139/160 run=21 wait=0 swap=0 util=40.1% prem=0 dem=0
+    [static_d2_r2.0_s0] step=8500 t=134.2s done=151/160 run=9 wait=0 swap=0 util=17.4% prem=0 dem=0
+    [static_d2_r2.0_s0] step=9000 t=138.6s done=156/160 run=4 wait=0 swap=0 util=8.2% prem=0 dem=0
+  DONE [static_d2_r2.0_s0] mk=141.4s | acc=57.50% (92/160) | rps=1.131 | ok_rps=0.650 | TTFT p99=0.28s | TPOT p99=22.7ms | prem=0 dem=0 swp=0.0GB rec=0 | tok_d=2.00 step_d=2.00 | w/ok=8,882
+    [adm_mixloop_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.7% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=1500 t=19.4s done=6/160 run=29 wait=0 swap=0 util=22.9% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=2000 t=29.0s done=9/160 run=47 wait=0 swap=0 util=35.9% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=2500 t=42.3s done=15/160 run=84 wait=0 swap=0 util=58.3% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=3000 t=58.3s done=28/160 run=107 wait=0 swap=0 util=89.5% prem=0 dem=0
+    [adm_mixloop_r2.0_s0] step=3500 t=76.3s done=50/160 run=110 wait=0 swap=0 util=99.2% prem=17 dem=0
+    [adm_mixloop_r2.0_s0] step=4000 t=93.0s done=67/160 run=91 wait=2 swap=0 util=99.7% prem=42 dem=0
+    [adm_mixloop_r2.0_s0] step=4500 t=107.7s done=85/160 run=75 wait=0 swap=0 util=89.3% prem=47 dem=0
+    [adm_mixloop_r2.0_s0] step=5000 t=122.2s done=91/160 run=69 wait=0 swap=0 util=98.6% prem=48 dem=0
+    [adm_mixloop_r2.0_s0] step=5500 t=137.2s done=98/160 run=62 wait=0 swap=0 util=98.7% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=6000 t=151.6s done=106/160 run=54 wait=0 swap=0 util=96.9% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=6500 t=165.1s done=119/160 run=41 wait=0 swap=0 util=68.4% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=7000 t=175.0s done=128/160 run=32 wait=0 swap=0 util=54.6% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=7500 t=183.0s done=140/160 run=20 wait=0 swap=0 util=35.8% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=8000 t=189.1s done=148/160 run=12 wait=0 swap=0 util=23.0% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=8500 t=193.1s done=156/160 run=4 wait=0 swap=0 util=6.9% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=9000 t=196.6s done=156/160 run=4 wait=0 swap=0 util=7.9% prem=53 dem=0
+    [adm_mixloop_r2.0_s0] step=9500 t=200.3s done=157/160 run=3 wait=0 swap=0 util=6.6% prem=53 dem=0
+  DONE [adm_mixloop_r2.0_s0] mk=200.7s | acc=59.38% (95/160) | rps=0.797 | ok_rps=0.473 | TTFT p99=102.02s | TPOT p99=35.3ms | prem=53 dem=0 swp=0.0GB rec=73360 | tok_d=2.55 step_d=2.71 | w/ok=12,822
+    [ours_demote_oldest_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.7% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=1500 t=19.3s done=6/160 run=29 wait=0 swap=0 util=22.8% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=2000 t=28.9s done=9/160 run=47 wait=0 swap=0 util=35.9% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=2500 t=42.0s done=15/160 run=83 wait=0 swap=0 util=58.0% prem=0 dem=0
+    [ours_demote_oldest_r2.0_s0] step=3000 t=57.9s done=26/160 run=109 wait=0 swap=0 util=81.1% prem=0 dem=12
+    [ours_demote_oldest_r2.0_s0] step=3500 t=73.1s done=47/160 run=112 wait=0 swap=0 util=78.5% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=4000 t=85.4s done=73/160 run=87 wait=0 swap=0 util=86.0% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=4500 t=97.0s done=93/160 run=67 wait=0 swap=0 util=80.6% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=5000 t=108.7s done=99/160 run=61 wait=0 swap=0 util=88.2% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=5500 t=120.9s done=111/160 run=49 wait=0 swap=0 util=82.0% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=6000 t=131.4s done=124/160 run=36 wait=0 swap=0 util=66.6% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=6500 t=140.1s done=141/160 run=19 wait=0 swap=0 util=37.3% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=7000 t=145.8s done=152/160 run=8 wait=0 swap=0 util=16.0% prem=0 dem=88
+    [ours_demote_oldest_r2.0_s0] step=7500 t=149.8s done=158/160 run=2 wait=0 swap=0 util=4.4% prem=0 dem=88
+  DONE [ours_demote_oldest_r2.0_s0] mk=150.2s | acc=61.88% (99/160) | rps=1.065 | ok_rps=0.659 | TTFT p99=0.49s | TPOT p99=31.7ms | prem=0 dem=88 swp=0.0GB rec=0 | tok_d=2.40 step_d=2.46 | w/ok=9,679
+    [ours_demote_rand_r2.0_s0] step=500 t=6.0s done=0/160 run=19 wait=0 swap=0 util=5.9% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=1000 t=12.4s done=2/160 run=28 wait=0 swap=0 util=14.7% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=1500 t=19.4s done=6/160 run=29 wait=0 swap=0 util=22.9% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=2000 t=29.0s done=9/160 run=47 wait=0 swap=0 util=35.9% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=2500 t=42.0s done=15/160 run=83 wait=0 swap=0 util=58.0% prem=0 dem=0
+    [ours_demote_rand_r2.0_s0] step=3000 t=57.8s done=26/160 run=109 wait=0 swap=0 util=80.2% prem=0 dem=34
+    [ours_demote_rand_r2.0_s0] step=3500 t=72.8s done=51/160 run=108 wait=0 swap=0 util=79.3% prem=0 dem=82
+    [ours_demote_rand_r2.0_s0] step=4000 t=86.3s done=76/160 run=84 wait=0 swap=0 util=81.6% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=4500 t=98.1s done=89/160 run=71 wait=0 swap=0 util=85.6% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=5000 t=110.1s done=99/160 run=61 wait=0 swap=0 util=88.1% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=5500 t=122.3s done=106/160 run=54 wait=0 swap=0 util=90.3% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=6000 t=133.6s done=119/160 run=41 wait=0 swap=0 util=76.2% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=6500 t=143.1s done=138/160 run=22 wait=0 swap=0 util=44.1% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=7000 t=149.1s done=153/160 run=7 wait=0 swap=0 util=14.2% prem=0 dem=91
+    [ours_demote_rand_r2.0_s0] step=7500 t=153.0s done=159/160 run=1 wait=0 swap=0 util=2.2% prem=0 dem=91
+  DONE [ours_demote_rand_r2.0_s0] mk=153.5s | acc=57.50% (92/160) | rps=1.043 | ok_rps=0.600 | TTFT p99=0.48s | TPOT p99=31.7ms | prem=0 dem=91 swp=0.0GB rec=0 | tok_d=2.38 step_d=2.52 | w/ok=10,414
+
+ALL DONE -> /work/results_gh200/serving_ouro14b_n160_r12_r20.json
